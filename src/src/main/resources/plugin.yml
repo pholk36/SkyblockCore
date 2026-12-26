@@ -1,0 +1,8 @@
+name: SkyblockCore
+version: 1.0.0
+main: com.seninad.skyblockcore.SkyblockCore
+api-version: '1.21'
+commands:
+  is:
+    description: Adani olusturur veya adana isinlar.
+    aliases: [island, ada]
